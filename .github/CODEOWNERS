@@ -10,7 +10,7 @@
 /api/                    @LOGIN_API
 
 # Rôle 2 — Worker
-/worker/                 @Arthurinho20035
+/worker/                 @LOGIN_WORKER
 
 # Rôle 3 — Plateforme
 /infra/                  @LOGIN_INFRA
