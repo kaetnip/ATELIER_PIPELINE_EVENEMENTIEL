@@ -8,9 +8,9 @@
 
 ### Rôle 1 — API
 
-| Login GitHub | Rôle(s) | Prénom Nom |
+| Login GitHub | Rôle(s) | Shola MONTCHO |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @sholamontcho13-star | API | shola montcho |
 
 ### Rôle 2 — Worker
 
