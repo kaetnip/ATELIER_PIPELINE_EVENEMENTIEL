@@ -16,7 +16,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @Arthurinho20035 | Worker | Samuel Mongoue |
+| @LOGIN_WORKER | Worker | <nom prénom> |
 
 ### Rôle 3 — Plateforme
 
