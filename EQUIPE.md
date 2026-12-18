@@ -10,7 +10,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @sholamontcho13-star | API | shola montcho |
 
 ### Rôle 2 — Worker
 
